@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {
+      "name": "Example policy question",
+      "userId": "replace-with-firebase-user-id",
+      "documentIds": ["replace-with-ready-document-id"],
+      "question": "What retention period does the policy specify?",
+      "expectedAnswerTerms": ["30 days"],
+      "expectedPage": 9
+    }
+  ]
+}
